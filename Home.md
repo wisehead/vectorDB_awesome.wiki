@@ -28,4 +28,6 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 
 
 # 100. Questions
-* (1) vector search engine vs vector database
+* (1) vector search engine vs vector database？
+* (2) neural networks 
+* (3) embeddings

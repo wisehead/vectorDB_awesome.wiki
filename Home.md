@@ -26,6 +26,8 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 
 ## 3.3.Elastic Search + vector
 
+## 3.4 Jina
+
 
 # 100. Questions
 * (1) vector search engine vs vector database？

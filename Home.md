@@ -31,6 +31,9 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 * VGG 
 * ResNet(for image)
 
+## 4.3 Graph
+* PinSage
+
 # 100. Questions
 * (1) vector search engine vs vector database？
 * (2) neural networks 

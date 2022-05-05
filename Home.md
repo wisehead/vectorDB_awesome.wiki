@@ -13,3 +13,6 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 # 3.Scenarios
 - NLP
 - IMage Search
+
+# 100. Questions
+* (1) vector search engine vs vector database

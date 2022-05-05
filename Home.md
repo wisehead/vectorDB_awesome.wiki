@@ -14,8 +14,9 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 * ResNet(for image)
 
 # 3.Scenarios
-- NLP
-- IMage Search
+## 3.1 NLP
+## 3.2 IMage Search
+
 
 # 100. Questions
 * (1) vector search engine vs vector database

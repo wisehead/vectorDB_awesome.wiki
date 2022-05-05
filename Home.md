@@ -11,7 +11,8 @@ Design Wiki: [Design Doc](https://github.com/wisehead/vectorDB_awesome/wiki/2.Ve
 
 # 3.vectorDB Competition
 ## 3.1 milvus
-### (1)Design
+### (1) Design Doc
+https://github.com/wisehead/vectorDB_awesome/wiki/3.1-milvus
 ### (2)Code Review
 
 ## 3.2.weaviate

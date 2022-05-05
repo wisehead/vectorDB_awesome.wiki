@@ -8,8 +8,11 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 ## 1.3.Elastic Search + vector
 
 # 2. AI backgroud
-## 2.1 embedding
+## 2.1 Text Search/NLP
 * FastText
+* TF-IDF
+
+## 2.2 neural networks embeddings
 * Transformers
 * ResNet(for image)
 

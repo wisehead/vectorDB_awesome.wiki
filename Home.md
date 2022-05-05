@@ -3,7 +3,7 @@ Welcome to the vectorDB_awesome wiki!
 # 1.Scenarios
 ## 1.1 NLP
 ## 1.2 IMage Search
-details:[image search](https://github.com/wisehead/vectorDB_awesome/wiki/3.2-Image-Search)
+details:[image search](https://github.com/wisehead/vectorDB_awesome/wiki/1.2-Image-Search)
 
 
 # 2. Transformers & AI backgroud

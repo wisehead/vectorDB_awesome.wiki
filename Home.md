@@ -9,3 +9,7 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 
 # 2. AI backgroud
 ## 2.1 FastText and Transformers
+
+# 3.Scenarios
+- NLP
+- IMage Search

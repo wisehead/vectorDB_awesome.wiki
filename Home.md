@@ -34,6 +34,9 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 ## 4.3 Graph
 * PinSage
 
+## 4.4 Vedio
+## 4.5 Audio
+
 # 100. Questions
 * (1) vector search engine vs vector database？
 * (2) neural networks 

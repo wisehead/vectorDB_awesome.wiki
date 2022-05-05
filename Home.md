@@ -16,6 +16,7 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 # 3.Scenarios
 ## 3.1 NLP
 ## 3.2 IMage Search
+details:[image search](https://github.com/wisehead/vectorDB_awesome/wiki/3.2-Image-Search)
 
 
 # 100. Questions

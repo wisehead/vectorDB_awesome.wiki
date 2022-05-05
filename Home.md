@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 * TF-IDF
 
 ## 4.2 neural networks embeddings
-* Transformers
+* VGG 
 * ResNet(for image)
 
 # 100. Questions

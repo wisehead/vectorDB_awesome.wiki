@@ -24,6 +24,7 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 
 # 4. embeddings & AI backgroud
 ## 4.1 Text Search/NLP
+* Bert
 * FastText
 * TF-IDF
 

@@ -18,8 +18,8 @@ details:[image search](https://github.com/wisehead/vectorDB_awesome/wiki/1.2-Ima
 
 # 3.vectorDB Competition
 ## 3.1 milvus
-### Design
-### Code Review
+### (1)Design
+### (2)Code Review
 
 ## 3.2.weaviate
 https://www.youtube.com/watch?v=YkK5IKgxp-c

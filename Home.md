@@ -36,6 +36,8 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 
 ## 4.4 Vedio
 ## 4.5 Audio
+* LSTM
+* GMM/HMM
 
 # 100. Questions
 * (1) vector search engine vs vector database？

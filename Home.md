@@ -22,12 +22,12 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 
 ## 3.4 Jina
 
-# 4. Transformers & AI backgroud
+# 4. embeddings & AI backgroud
 ## 4.1 Text Search/NLP
 * FastText
 * TF-IDF
 
-## 4.2 neural networks embeddings
+## 4.2 Image
 * VGG 
 * ResNet(for image)
 

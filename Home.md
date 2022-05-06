@@ -52,11 +52,12 @@ code: https://github.com/semi-technologies/weaviate
 ## 4.5 vearch
 https://github.com/vearch/vearch
 
-| database | algorithm | distributed | interface | cloud native | languages |advantage | disadvantage |
-| :-----| ----: | :----: |:-----| ----: | :----: |:----: |:----: |
-| 单元格 | 单元格 | 单元格 |单元格 | 单元格 | 单元格 |单元格 |单元格 |
-| milvus | FAISS  | Y | REST API, SDK | milvus2.0 supports | go/c++ | - | - |
-| vearch | FAISS | 单元格 |单元格 | 单元格 | 单元格 |单元格 |单元格 |
+## 4.6 comparision
+| database | algorithm | distributed | interface | cloud native | languages | open source| advantage | disadvantage |
+| :-----| ----: | :----: |:-----| ----: | :----: |:----: |:----: |:----: |
+| 单元格 | 单元格 | 单元格 |单元格 | 单元格 | 单元格 |单元格 |单元格 |单元格 |
+| milvus | FAISS  | yes | REST API, SDK | milvus2.0 supports | go/c++ | yes |- | - |
+| vearch | FAISS | 单元格 |单元格 | 单元格 | 单元格 |单元格 |单元格 |单元格 |
 
 # 100. Questions
 * (1) vector search engine vs vector database？

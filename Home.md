@@ -58,8 +58,9 @@ https://github.com/vearch/vearch
 | 单元格 | 单元格 | 单元格 |单元格 | 单元格 | 单元格 |单元格 |单元格 |单元格 |
 | milvus | FAISS  | yes | REST API, SDK | milvus2.0 supports | go/c++ | https://github.com/milvus-io/milvus |- | - |
 | vearch | FAISS | yes | REST API, python SDK | no | go/c++ | https://github.com/vearch/vearch |- | - |
-| ZSearch+Proxima| self devloped | yes | integrated with Elastic Search | no | - | no |- |- |
+| ZSearch+Proxima| HNSW、SPTAG、ONNG | yes | integrated with Elastic Search | no | - | no |- |- |
 | pinecone | KNN, ANN,cosine (default), dot product and Euclidean | yes |REST API，filter | no | - |no |- |- |
+| Weaviate | HNSW,ANN | no |GraphQL | no | go |https://github.com/semi-technologies/weaviate |- |- |
 
 # 100. Questions
 * (1) vector search engine vs vector database？

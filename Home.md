@@ -62,6 +62,7 @@ https://github.com/vearch/vearch
 | pinecone | KNN, ANN,cosine (default), dot product and Euclidean | yes |REST API，filter | no | - |no |- |- |
 | Weaviate | HNSW,ANN | no(??) |GraphQL | no(??) | go |https://github.com/semi-technologies/weaviate |- |- |
 | Qdrant | HNSW | no |Rest API | no | Rust |https://github.com/qdrant/qdrant |- |- |
+| Vald | ANN/NGT | yes |RPC | yes | go |https://github.com/vdaas/vald |- |- |
 
 # 100. Questions
 * (1) vector search engine vs vector database？

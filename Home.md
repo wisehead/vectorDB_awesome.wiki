@@ -43,6 +43,7 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 
 ## 4.6 Multi-Model
 * TIRG（Text Image Residual Gating）
+* LSTM （Long Short Term Memory networks）
 
 
 # 100. Questions

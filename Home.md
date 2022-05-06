@@ -41,6 +41,9 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 * PANNs
 * GMM/HMM
 
+## 4.6 Multi-Model
+* TIRG（Text Image Residual Gating）
+
 
 # 100. Questions
 * (1) vector search engine vs vector database？

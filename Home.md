@@ -43,11 +43,14 @@ https://github.com/wisehead/vectorDB_awesome/wiki/3.1-milvus
 
 ## 4.2.weaviate
 https://www.youtube.com/watch?v=YkK5IKgxp-c
+code: https://github.com/semi-technologies/weaviate
 
 ## 4.3.Elastic Search + vector
 
 ## 4.4 Jina
 
+## 4.5 vearch
+https://github.com/vearch/vearch
 
 # 100. Questions
 * (1) vector search engine vs vector database？

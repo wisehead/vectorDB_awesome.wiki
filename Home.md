@@ -60,7 +60,8 @@ https://github.com/vearch/vearch
 | vearch | FAISS | yes | REST API, python SDK | no | go/c++ | https://github.com/vearch/vearch |- | - |
 | ZSearch+Proxima| HNSW、SPTAG、ONNG | yes | integrated with Elastic Search | no | - | no |- |- |
 | pinecone | KNN, ANN,cosine (default), dot product and Euclidean | yes |REST API，filter | no | - |no |- |- |
-| Weaviate | HNSW,ANN | no |GraphQL | no | go |https://github.com/semi-technologies/weaviate |- |- |
+| Weaviate | HNSW,ANN | no(??) |GraphQL | no(??) | go |https://github.com/semi-technologies/weaviate |- |- |
+| Qdrant | HNSW | no |Rest API | no | Rust |https://github.com/qdrant/qdrant |- |- |
 
 # 100. Questions
 * (1) vector search engine vs vector database？

@@ -49,3 +49,4 @@ https://www.youtube.com/watch?v=YkK5IKgxp-c
 * (4) Spark
 * (5) Pytorch、Tensorflow、Keras
 * (6) Flink
+* (7) kubernets, Cloud Native

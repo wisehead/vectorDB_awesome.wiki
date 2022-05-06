@@ -57,7 +57,7 @@ https://github.com/vearch/vearch
 | :-----| ----: | :----: |:-----| ----: | :----: |:----: |:----: |:----: |
 | 单元格 | 单元格 | 单元格 |单元格 | 单元格 | 单元格 |单元格 |单元格 |单元格 |
 | milvus | FAISS  | yes | REST API, SDK | milvus2.0 supports | go/c++ | yes |- | - |
-| vearch | FAISS | 单元格 |单元格 | 单元格 | 单元格 |单元格 |单元格 |单元格 |
+| vearch | FAISS | yes | REST API | no | go/c++ | yes |- | - |
 
 # 100. Questions
 * (1) vector search engine vs vector database？

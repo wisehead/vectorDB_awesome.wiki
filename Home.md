@@ -64,6 +64,7 @@ https://github.com/vearch/vearch
 | Qdrant | HNSW | no |Rest API | no | Rust |https://github.com/qdrant/qdrant |- |- |
 | Vald | ANN/NGT | yes |RPC | yes | go |https://github.com/vdaas/vald |- |- |
 | Vespa | HNSW | yes |REST API | no | java/c++ |https://github.com/vespa-engine/vespa |supports both regular text search and fast approximate vector search (ANN) |- |
+| GSI APU Board for Elasticsearch and OpenSearch | Hamming Space Locality Preserving Neural Hashing. | no | hardware APIs | - | - |no |Vector search hardware backend for your Elasticsearch / OpenSearch |It is offered as an on-prem APU board |
 
 # 100. Questions
 * (1) vector search engine vs vector database？

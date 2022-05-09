@@ -75,3 +75,7 @@ https://github.com/vearch/vearch
 * (6) Flink
 * (7) kubernets, Cloud Native
 * (8) hadoop, HBase, HDFS
+* (9) Pulsar
+* (10) Kafka
+* (11) ES
+* (12) solr
